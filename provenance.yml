@@ -9,32 +9,32 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   arazzo/amazon-eventbridge-archive-event-bus-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-eventbridge-audit-bus-rules-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-eventbridge-create-and-verify-archive-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-eventbridge-create-rule-with-targets-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-eventbridge-decommission-rule-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-eventbridge-inspect-rule-and-targets-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-eventbridge-provision-event-bus-routing-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-eventbridge-route-and-emit-event-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-eventbridge-teardown-event-bus-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   asyncapi/amazon-eventbridge-asyncapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -213,14 +213,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-cancel-replay-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-create-api-destination-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-create-api-destination-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-create-archive-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -228,14 +228,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-create-connection-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-create-endpoint-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-create-endpoint-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-create-event-bus-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -243,32 +243,32 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-create-partner-event-source-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-deauthorize-connection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-delete-connection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-delete-event-bus-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-delete-partner-event-source-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-delete-rule-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-describe-api-destination-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-describe-connection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-describe-endpoint-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-describe-event-bus-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -276,17 +276,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-describe-event-source-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-describe-partner-event-source-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-describe-partner-event-source-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-describe-replay-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-describe-rule-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -300,11 +300,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-list-api-destinations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-api-destinations-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-archives-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -312,11 +312,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-list-connections-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-endpoints-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-event-buses-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -324,26 +324,26 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-list-event-sources-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-partner-event-source-accounts-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-partner-event-sources-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-partner-event-sources-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-replays-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-replays-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-rule-names-by-target-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-list-rules-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -363,8 +363,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-put-permission-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-put-rule-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -387,35 +387,35 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-start-replay-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-start-replay-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-target-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-eventbridge-update-api-destination-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-update-connection-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-update-connection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-update-endpoint-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-update-endpoint-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-update-event-bus-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-eventbridge-update-event-bus-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-structure/amazon-eventbridge-create-archive-request-structure.json:
     method: unknown
     evidence: no authorship recorded
@@ -512,6 +512,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -576,6 +579,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-eventbridge-lifecycle.yml:
